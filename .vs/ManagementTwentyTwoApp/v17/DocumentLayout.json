@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|c:\\users\\pulasthi\\source\\repos\\managementtwentytwoapp\\controllers\\testtablecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|solutionrelative:controllers\\testtablecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|c:\\users\\pulasthi\\source\\repos\\managementtwentytwoapp\\views\\testtable\\testtableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|solutionrelative:views\\testtable\\testtableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|c:\\users\\pulasthi\\source\\repos\\managementtwentytwoapp\\models\\testtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|solutionrelative:models\\testtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|c:\\users\\pulasthi\\source\\repos\\managementtwentytwoapp\\views\\testtable\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|solutionrelative:views\\testtable\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|c:\\users\\pulasthi\\source\\repos\\managementtwentytwoapp\\models\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FA97B51-9B99-4EE8-9C81-D258D7C21E87}|ManagementTwentyTwoApp.csproj|solutionrelative:models\\departments.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Departments.cs",
+              "DocumentMoniker": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Models\\Departments.cs",
+              "RelativeDocumentMoniker": "Models\\Departments.cs",
+              "ToolTip": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Models\\Departments.cs",
+              "RelativeToolTip": "Models\\Departments.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T13:05:37.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Views\\TestTable\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\TestTable\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Views\\TestTable\\Index.cshtml",
+              "RelativeToolTip": "Views\\TestTable\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-19T12:04:19.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestTableController.cs",
+              "DocumentMoniker": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Controllers\\TestTableController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TestTableController.cs",
+              "ToolTip": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Controllers\\TestTableController.cs",
+              "RelativeToolTip": "Controllers\\TestTableController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA8wCwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:59:51.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestTable.cs",
+              "DocumentMoniker": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Models\\TestTable.cs",
+              "RelativeDocumentMoniker": "Models\\TestTable.cs",
+              "ToolTip": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Models\\TestTable.cs",
+              "RelativeToolTip": "Models\\TestTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T10:31:23.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestTableViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Views\\TestTable\\TestTableViewModel.cs",
+              "RelativeDocumentMoniker": "Views\\TestTable\\TestTableViewModel.cs",
+              "ToolTip": "C:\\Users\\Pulasthi\\source\\repos\\ManagementTwentyTwoApp\\Views\\TestTable\\TestTableViewModel.cs",
+              "RelativeToolTip": "Views\\TestTable\\TestTableViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T13:56:24.295Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
